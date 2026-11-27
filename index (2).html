@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>책으로 만나는 우리 | 독서모임 멤버 모집</title>
+  <style>
+    :root{
+      --bg:#f7f3ec; --paper:#fffdf9; --ink:#26231f; --muted:#756f67;
+      --accent:#6d7f67; --accent2:#d9a66a; --line:#e8e0d4;
+    }
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);
+      font-family:Arial,"Noto Sans KR",sans-serif;line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 28px}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-family:Georgia,serif;font-size:22px;font-weight:700}
+    .navlink{font-size:14px;color:var(--muted)}
+    .hero{padding:86px 0 110px;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:12px}
+    h1{font-family:Georgia,"Noto Serif KR",serif;font-size:clamp(46px,7vw,78px);
+      line-height:1.05;margin:18px 0 24px;letter-spacing:-.04em}
+    .hero p{font-size:18px;color:var(--muted);max-width:560px}
+    .buttons{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+    .btn{padding:14px 22px;border-radius:999px;border:1px solid var(--ink);font-weight:700;font-size:14px}
+    .primary{background:var(--ink);color:white}.secondary{background:transparent}
+    .book{height:390px;background:var(--accent);border-radius:180px 180px 18px 18px;position:relative;overflow:hidden}
+    .book:before{content:"READ\\A TOGETHER";white-space:pre;position:absolute;inset:55px 42px;
+      border:1px solid rgba(255,255,255,.5);border-radius:140px 140px 10px 10px;
+      color:white;font-family:Georgia,serif;font-size:38px;line-height:1.1;display:flex;align-items:center;justify-content:center;text-align:center}
+    .book:after{content:"2026 · BOOK CLUB";position:absolute;bottom:28px;left:0;right:0;text-align:center;color:#eef3ea;font-size:11px;letter-spacing:.18em}
+    section{padding:92px 0;border-top:1px solid var(--line)}
+    .sectionhead{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:40px}
+    h2{font-family:Georgia,"Noto Serif KR",serif;font-size:40px;margin:0;letter-spacing:-.03em}
+    .sectionhead p{max-width:480px;color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--paper);padding:30px;border:1px solid var(--line);border-radius:18px;min-height:190px}
+    .num{font-family:Georgia,serif;font-size:32px;color:var(--accent2)}
+    .card h3{margin:14px 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .quote{background:var(--ink);color:white;border-radius:24px;padding:58px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+    .quote blockquote{font-family:Georgia,serif;font-size:34px;line-height:1.3;margin:0}
+    .quote p{color:#c9c3bb}.info{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+    .info div{background:var(--paper);padding:28px}.info small{color:var(--muted);display:block;margin-bottom:7px}
+    .info strong{font-size:17px}
+    .apply{background:#e9efe6;border-radius:24px;padding:55px;text-align:center}
+    .apply h2{margin-bottom:12px}.apply p{color:var(--muted);margin-bottom:26px}
+    footer{padding:35px 0;color:var(--muted);font-size:12px}
+    @media(max-width:760px){
+      .hero{grid-template-columns:1fr;padding:55px 0 75px}.book{height:300px}
+      .cards,.info{grid-template-columns:1fr}.quote{grid-template-columns:1fr;padding:35px}
+      .sectionhead{display:block}.sectionhead p{margin-top:15px}h2{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">책으로 만나는 우리</div>
+      <a class="navlink" href="#apply">멤버 신청하기 →</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero" style="border-top:0">
+    <div>
+      <div class="eyebrow">BOOK CLUB · MEMBER RECRUITMENT</div>
+      <h1>읽고,<br>나누고,<br>조금 더 가까워지는 시간.</h1>
+      <p>혼자 읽는 책을 함께 읽는 경험으로 바꿔보세요. 좋은 책 한 권과 편안한 대화, 그리고 오래 기억될 사람들을 기다립니다.</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLScVw2CRJJW-9OUxUQLAHJoyVLzdGUfXqMEd9E5P-717Gaa1Lw/viewform" target="_blank" rel="noopener">모임 신청하기</a>
+        <a class="btn secondary" href="#about">모임 알아보기</a>
+      </div>
+    </div>
+    <div class="book" aria-label="독서모임 이미지 영역"></div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sectionhead">
+        <h2>이런 모임이에요</h2>
+        <p>책을 많이 읽는 사람보다, 한 권의 책을 읽고 자기 생각을 나누고 싶은 사람을 위한 모임입니다.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="num">01</div><h3>한 달, 한 권</h3><p>부담스럽지 않은 속도로 한 권을 함께 읽고 이야기합니다.</p></article>
+        <article class="card"><div class="num">02</div><h3>생각을 나누는 대화</h3><p>정답을 찾기보다 서로 다른 시선과 경험을 편하게 나눕니다.</p></article>
+        <article class="card"><div class="num">03</div><h3>꾸준히 만나는 사람들</h3><p>책을 계기로 만나지만, 결국 사람과 사람 사이의 연결을 만들어갑니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="quote">
+        <blockquote>“좋은 책은<br>혼자 읽어도 좋지만,<br>함께 이야기하면 오래 남습니다.”</blockquote>
+        <div>
+          <p>아직 세부 일정과 모집 조건은 준비 중입니다. 아래 신청 버튼을 누르면 Google Forms 설문으로 연결되도록 구성할 수 있어요.</p>
+          <p>모임의 분위기, 일정, 모집 인원, 참가비 등은 내용을 정해주시면 이 페이지에 자연스럽게 반영하겠습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sectionhead">
+        <h2>모임 기본 정보</h2>
+        <p>현재는 페이지 구조를 먼저 잡아두었습니다. 구체적인 내용을 알려주시면 바로 수정할 수 있습니다.</p>
+      </div>
+      <div class="info">
+        <div><small>MEETING</small><strong>월 1회 / 정기 모임</strong></div>
+        <div><small>FORMAT</small><strong>책 읽기 + 자유로운 대화</strong></div>
+        <div><small>MEMBERS</small><strong>함께할 멤버 모집 중</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="wrap">
+      <div class="apply">
+        <h2>우리와 함께 읽어볼래요?</h2>
+        <p>신청 내용은 Google Forms로 받을 예정입니다.</p>
+        <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLScVw2CRJJW-9OUxUQLAHJoyVLzdGUfXqMEd9E5P-717Gaa1Lw/viewform" target="_blank" rel="noopener">멤버 신청하기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 BOOK CLUB · 읽고 나누는 사람들의 모임</div>
+</footer>
+</body>
+</html>
